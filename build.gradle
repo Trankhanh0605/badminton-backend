@@ -10,7 +10,7 @@ description = 'p3'
 
 java {
     toolchain {
-//        Change to 23 for fitting
+    //  Change to 23 for fitting
         languageVersion = JavaLanguageVersion.of(23)
     }
 }

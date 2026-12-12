@@ -1,0 +1,14 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "p3-postgres",
+      "Group": "Servers",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "mydatabase",
+      "Username": "myuser",
+      "PassFile": "/.pgpass",
+      "SSLMode": "prefer"
+    }
+  }
+}
